@@ -31,7 +31,8 @@ class PortfolioData {
 
   static const playStore =
       'https://play.google.com/store/apps/details?id=ae.payten.wallet.app';
-  static const appStore = 'https://apps.apple.com/in/app/pay10-uae/id6739810874';
+  static const appStore =
+      'https://apps.apple.com/in/app/pay10-uae/id6739810874';
   static const playStoreIndia =
       'https://play.google.com/store/apps/details?id=in.pay10.wallet.app';
   static const appStoreIndia =
@@ -132,7 +133,7 @@ class PortfolioData {
         ProjectLink('Google Play', playStoreIndia, Icons.shop_rounded),
         // iOS build is in App Store review. When it goes live, delete
         // `comingSoon: true` and the button becomes a normal link.
-        ProjectLink('App Store', appStoreIndia, Icons.apple, comingSoon: true),
+        ProjectLink('App Store', appStoreIndia, Icons.apple),
       ],
       featured: true,
       orbit: ['Wallet', 'NPCI', 'Payments', 'Secure'],
@@ -203,7 +204,10 @@ class PortfolioData {
           'ChatGPT, Gemini and Groq in the middle of a call. The code is '
           'private, but I am happy to walk you through it or show a live demo.',
       tags: [
-        'Flutter Desktop', 'Platform Channels', 'LLM Streaming', 'Provider',
+        'Flutter Desktop',
+        'Platform Channels',
+        'LLM Streaming',
+        'Provider',
         'On-device Speech',
       ],
       icon: Icons.headset_mic_rounded,
@@ -237,7 +241,9 @@ class PortfolioData {
       icon: Icons.fitness_center_rounded,
       accent: Color(0xFFFF6B9D),
       links: [
-        ProjectLink('View code', 'https://github.com/Pathaan776/exercise-with-AI',
+        ProjectLink(
+            'View code',
+            'https://github.com/Pathaan776/exercise-with-AI',
             Icons.code_rounded),
       ],
       badge: 'SIDE PROJECT · AI',
@@ -247,20 +253,42 @@ class PortfolioData {
 
   static const skills = {
     'Mobile': [
-      'Flutter', 'Dart', 'Flutter Web', 'Android', 'iOS', 'Animations',
-      'Push Notifications', 'Platform Channels',
+      'Flutter',
+      'Dart',
+      'Flutter Web',
+      'Android',
+      'iOS',
+      'Animations',
+      'Push Notifications',
+      'Platform Channels',
     ],
     'Architecture': [
-      'BLoC / Cubit', 'GetX', 'Provider', 'Riverpod', 'MVVM',
-      'Clean Architecture', 'go_router',
+      'BLoC / Cubit',
+      'GetX',
+      'Provider',
+      'Riverpod',
+      'MVVM',
+      'Clean Architecture',
+      'go_router',
     ],
     'Backend & Data': [
-      'REST APIs', 'Firebase', 'Firestore', 'Crashlytics', 'SQLite',
-      'Payment Gateways', 'Secure Tokens',
+      'REST APIs',
+      'Firebase',
+      'Firestore',
+      'Crashlytics',
+      'SQLite',
+      'Payment Gateways',
+      'Secure Tokens',
     ],
     'Tools & Delivery': [
-      'Git', 'CI/CD', 'Play Store', 'App Store', 'Flutter DevTools',
-      'Figma', 'Jira', 'Agile',
+      'Git',
+      'CI/CD',
+      'Play Store',
+      'App Store',
+      'Flutter DevTools',
+      'Figma',
+      'Jira',
+      'Agile',
     ],
   };
 }
