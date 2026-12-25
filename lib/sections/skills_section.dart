@@ -33,7 +33,7 @@ class SkillsSection extends StatelessWidget {
         const SectionHeader(
           index: '04',
           title: 'Skills & tools',
-          subtitle: 'What I use at work almost every day.',
+          subtitle: 'What I have been building apps with.',
         ),
         const SizedBox(height: 40),
         LayoutBuilder(builder: (context, c) {

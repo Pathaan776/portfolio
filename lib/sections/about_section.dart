@@ -31,7 +31,7 @@ class AboutSection extends StatelessWidget {
             children: const [
               _Info(Icons.location_on_outlined, PortfolioData.location),
               _Info(Icons.work_outline_rounded, 'FinTech · Web3 · E-commerce'),
-              _Info(Icons.timer_outlined, 'Can join in 15 days'),
+              _Info(Icons.badge_outlined, 'Flutter Developer at CBQ'),
             ],
           ),
         ],

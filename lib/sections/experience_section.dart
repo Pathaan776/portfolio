@@ -17,7 +17,7 @@ class ExperienceSection extends StatelessWidget {
         const SectionHeader(
           index: '02',
           title: 'Experience',
-          subtitle: 'Two companies, six years and a lot of apps.',
+          subtitle: 'Three companies, six years and a lot of apps.',
         ),
         const SizedBox(height: 48),
         for (var i = 0; i < items.length; i++)

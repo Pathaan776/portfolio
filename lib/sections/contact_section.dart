@@ -34,8 +34,8 @@ class ContactSection extends StatelessWidget {
                   ConstrainedBox(
                     constraints: const BoxConstraints(maxWidth: 560),
                     child: const Text(
-                      "If you are hiring a Flutter developer, or someone to lead "
-                      "a small mobile team, I'd love to hear from you. Email, "
+                      "Want to talk about Flutter, FinTech apps or something I "
+                      "have built? I'd love to hear from you. Email, "
                       'call or WhatsApp, whichever is easier. I try to reply '
                       'within a day.',
                       textAlign: TextAlign.center,
@@ -72,12 +72,13 @@ class ContactSection extends StatelessWidget {
                         filled: false,
                         onTap: () => openUrl(PortfolioData.linkedIn),
                       ),
-                      GlowButton(
-                        label: 'Download resume',
-                        icon: Icons.download_rounded,
-                        filled: false,
-                        onTap: () => downloadResume(context),
-                      ),
+                      if (PortfolioData.showResume)
+                        GlowButton(
+                          label: 'Download resume',
+                          icon: Icons.download_rounded,
+                          filled: false,
+                          onTap: () => downloadResume(context),
+                        ),
                     ],
                   ),
                   const SizedBox(height: 28),
@@ -243,11 +244,12 @@ class Footer extends StatelessWidget {
                 tooltip: 'Email',
                 onTap: () => openUrl('mailto:${PortfolioData.email}'),
               ),
-              _SocialIcon(
-                icon: Icons.description_outlined,
-                tooltip: 'Download resume',
-                onTap: () => downloadResume(context),
-              ),
+              if (PortfolioData.showResume)
+                _SocialIcon(
+                  icon: Icons.description_outlined,
+                  tooltip: 'Download resume',
+                  onTap: () => downloadResume(context),
+                ),
               _SocialIcon(
                 icon: Icons.call_rounded,
                 tooltip: PortfolioData.phone,

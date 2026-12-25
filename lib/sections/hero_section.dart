@@ -32,7 +32,7 @@ class HeroSection extends StatelessWidget {
       children: [
         Reveal(
           delay: const Duration(milliseconds: 100),
-          child: _AvailableBadge(),
+          child: _StatusBadge(),
         ),
         const SizedBox(height: 28),
         Reveal(
@@ -94,12 +94,13 @@ class HeroSection extends StatelessWidget {
                 filled: false,
                 onTap: onContact,
               ),
-              GlowButton(
-                label: 'Resume',
-                icon: Icons.download_rounded,
-                filled: false,
-                onTap: () => downloadResume(context),
-              ),
+              if (PortfolioData.showResume)
+                GlowButton(
+                  label: 'Resume',
+                  icon: Icons.download_rounded,
+                  filled: false,
+                  onTap: () => downloadResume(context),
+                ),
             ],
           ),
         ),
@@ -155,12 +156,12 @@ class HeroSection extends StatelessWidget {
   }
 }
 
-class _AvailableBadge extends StatefulWidget {
+class _StatusBadge extends StatefulWidget {
   @override
-  State<_AvailableBadge> createState() => _AvailableBadgeState();
+  State<_StatusBadge> createState() => _StatusBadgeState();
 }
 
-class _AvailableBadgeState extends State<_AvailableBadge>
+class _StatusBadgeState extends State<_StatusBadge>
     with SingleTickerProviderStateMixin {
   late final AnimationController _c = AnimationController(
     vsync: this,
@@ -195,7 +196,7 @@ class _AvailableBadgeState extends State<_AvailableBadge>
           ),
           const SizedBox(width: 10),
           const Text(
-            'Open to new opportunities',
+            'Now building at CBQ, Doha',
             style: TextStyle(
               color: AppColors.secondary,
               fontSize: 13,

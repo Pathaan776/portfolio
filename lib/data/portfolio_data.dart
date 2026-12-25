@@ -6,16 +6,16 @@ class PortfolioData {
   static const name = 'Rahish Khan';
   static const firstName = 'Rahish';
   static const roles = [
-    'Senior Flutter Developer',
-    'Mobile Team Lead',
+    'Flutter Developer',
     'FinTech App Builder',
     'Web3 Wallet Engineer',
   ];
   static const tagline =
-      "I've been building Flutter apps for six years. Right now I lead the "
-      'mobile team at Pay10. Our UAE wallet is live on the Play Store and the '
-      'App Store, and Pay10 India is now live on the Play Store too.';
-  static const location = 'Delhi NCR, India';
+      "I've been building Flutter apps for six years. I recently joined "
+      'Commercial Bank of Qatar (CBQ) in Doha as a Flutter Developer. Before '
+      'that I built the Pay10 UAE and Pay10 India wallets, both live on the '
+      'Play Store and the App Store.';
+  static const location = 'Doha, Qatar';
 
   static const email = 'khanrahish776@gmail.com';
   static const phone = '+91 99588 01488';
@@ -24,6 +24,9 @@ class PortfolioData {
   static const linkedIn = 'https://www.linkedin.com/in/rahish-khan/';
   // Add your GitHub URL here when you want it public, e.g. 'https://github.com/yourname'
   static const String? github = 'https://github.com/Pathaan776';
+  // Set to true to show the resume buttons again, after putting
+  // the new PDF at web/resume.pdf. The old one is in resume_old/.
+  static const showResume = false;
   // The resume lives at web/resume.pdf (served at /resume.pdf).
   // Replace that file to update it. Visitors get it under resumeFileName.
   static const resumeUrl = 'resume.pdf';
@@ -36,7 +39,7 @@ class PortfolioData {
   static const playStoreIndia =
       'https://play.google.com/store/apps/details?id=in.pay10.wallet.app';
   static const appStoreIndia =
-      'https://apps.apple.com/us/app/pay10-india/id6804961349';
+      'https://apps.apple.com/in/app/pay10-india/id6804961349';
 
   static const about =
       'I started working with Flutter in 2020 at Quick Web Codes, a small '
@@ -45,12 +48,14 @@ class PortfolioData {
       'direct-selling apps. The one I am proudest of is KOOP Wallet, a '
       'non-custodial wallet that works with 7 blockchains and keeps private '
       'keys on the phone.\n\n'
-      'In 2024 I joined Pay10. I lead a team of four developers and look after '
-      'the Pay10 UAE wallet from the first commit to the store release. Scan & '
-      'Pay, fund transfers, bank linking and Emirates ID KYC all went through '
-      'my hands, and about 2,000 people use the app today. After we got '
-      'our NPCI licence in August 2026, my team built Pay10 India, and it is '
-      'now live on Google Play too.\n\n'
+      'In 2024 I joined Pay10, where I led a team of four developers and '
+      'looked after the Pay10 UAE wallet from the first commit to the store '
+      'release. Scan & Pay, fund transfers, bank linking and Emirates ID KYC '
+      'all went through my hands, and the app grew to about 2,000 active '
+      'users. After the NPCI licence came in August 2026, my team built Pay10 '
+      'India, and it is live on Google Play and the App Store too.\n\n'
+      'In December 2026 I moved to Commercial Bank of Qatar (CBQ) in Doha, '
+      'where I work as a Flutter Developer.\n\n'
       'The part I enjoy most is taking a messy requirement and turning it into '
       'an app that feels simple to use and is easy for the next developer to '
       'work on.';
@@ -64,20 +69,33 @@ class PortfolioData {
 
   static const experience = [
     Experience(
+      role: 'Flutter Developer',
+      company: 'Commercial Bank of Qatar (CBQ)',
+      place: 'Doha',
+      period: 'Dec 2026 – Present',
+      points: [
+        'Develop and maintain mobile app features in Flutter and Dart.',
+        'Integrate REST APIs and manage app state.',
+        'Write clean, reusable code using Clean Architecture and MVVM.',
+        'Fix bugs and improve app performance and stability.',
+        'Handle tokens and user data securely, and take part in code reviews.',
+      ],
+    ),
+    Experience(
       role: 'Flutter Developer · Team Lead',
       company: 'Pay10',
       place: 'Delhi',
-      period: 'May 2024 – Present',
+      period: 'May 2024 – Nov 2026',
       points: [
-        'I lead a team of 4 Flutter developers. I review their code, plan '
-            'sprints and help the newer folks when they get stuck.',
-        'I built and look after the Pay10 UAE wallet. It is live on Google '
-            'Play and the App Store with around 2,000 active users.',
-        'I worked on Scan & Pay, fund transfers, bank account linking and a '
+        'Led a team of 4 Flutter developers: reviewed their code, planned '
+            'sprints and helped the newer folks when they got stuck.',
+        'Built and looked after the Pay10 UAE wallet. It is live on Google '
+            'Play and the App Store and grew to around 2,000 active users.',
+        'Worked on Scan & Pay, fund transfers, bank account linking and a '
             'KYC flow that reads the Emirates ID with OCR.',
         'After the NPCI licence in August 2026, we built and launched Pay10 '
-            'India. It is now live on Google Play.',
-        'I handle Play Store and App Store releases and send UAT builds to '
+            'India. It is live on Google Play and the App Store.',
+        'Handled Play Store and App Store releases and sent UAT builds to '
             'testers through Firebase App Distribution.',
       ],
     ),
@@ -106,8 +124,8 @@ class PortfolioData {
       description:
           'A digital wallet for people in the UAE. You can scan a QR to pay, '
           'send money, link your bank account and finish KYC by scanning your '
-          'Emirates ID. I have worked on it since day one and it is live on '
-          'both stores.',
+          'Emirates ID. I worked on it from day one until November 2026, and '
+          'it is live on both stores.',
       tags: ['Flutter', 'BLoC', 'GetX', 'Firebase', 'KYC', 'Payments'],
       icon: Icons.account_balance_wallet_rounded,
       accent: Color(0xFF7C5CFF),
@@ -122,17 +140,15 @@ class PortfolioData {
       title: 'Pay10 India',
       subtitle: 'Digital wallet for India · Live',
       description:
-          'The India version of our wallet. We started building it once Pay10 '
-          'got its NPCI licence in August 2026, using what we learned from the '
-          'UAE app. It is live on Google Play, and the iOS version is in App '
-          'Store review right now.',
-      tags: ['Flutter', 'Payments', 'NPCI', 'Firebase', 'Team Lead'],
+          'The India version of the Pay10 wallet. My team started building it '
+          'once Pay10 got its NPCI licence in August 2026, using what we '
+          'learned from the UAE app. It is live on Google Play and the App '
+          'Store.',
+      tags: ['Flutter', 'Payments', 'UPI', 'NPCI', 'Firebase'],
       icon: Icons.currency_rupee_rounded,
       accent: Color(0xFF00D1B2),
       links: [
         ProjectLink('Google Play', playStoreIndia, Icons.shop_rounded),
-        // iOS build is in App Store review. When it goes live, delete
-        // `comingSoon: true` and the button becomes a normal link.
         ProjectLink('App Store', appStoreIndia, Icons.apple),
       ],
       featured: true,

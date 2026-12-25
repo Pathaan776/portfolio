@@ -23,7 +23,7 @@ class ProjectsSection extends StatelessWidget {
         const SectionHeader(
           index: '03',
           title: 'Featured work',
-          subtitle: 'A few apps I have built. The first two are live on Google Play right now.',
+          subtitle: 'A few apps I have built. The first two are live on Google Play and the App Store.',
         ),
         const SizedBox(height: 48),
         // Side by side on wide screens, stacked on smaller ones.

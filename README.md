@@ -20,7 +20,8 @@ flutter run -d chrome
 
 Everything (text, projects, skills, links) is in **`lib/data/portfolio_data.dart`**.
 - GitHub link: set `github` to your URL — an icon appears in the footer automatically.
-- Resume button: drop your PDF at `web/resume.pdf`.
+- Resume button: hidden for now. To bring it back, drop the new PDF at `web/resume.pdf`
+  and set `showResume` to `true` in `portfolio_data.dart`.
 
 ## Deploy free on GitHub Pages
 
